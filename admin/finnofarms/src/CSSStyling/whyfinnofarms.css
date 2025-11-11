@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500&family=Roboto:wght@300;400;500;700&display=swap');
+
+.whyfinnofarms_container {
+    text-align: center;
+    padding-left: 5vw;
+    padding-right: 5vw;
+    box-shadow: rgba(60, 64, 67, 0.6) 0px 1px 2px 0px, rgba(60, 64, 67, 0.5) 0px 2px 6px 2px;
+    /* min-height: 125vh; */
+    max-height: fit-content;
+    overflow: visible;
+    padding-bottom: 3em;
+}
+
+.products_fish{
+    color: #1f75bb;
+}
+
+.products_fruit{
+    color: crimson;
+}
+
+.products_veg{
+    color: forestgreen;
+}
+
+.whyfinnofarms_heading {
+    padding-top: 1em;
+    color: #889c0b;
+    padding-bottom: 0.5em;
+    border-bottom: 0.08em solid #889c0b;
+}
+
+blockquote {
+    border: none;
+    font-family: 'Montserrat';
+    margin-bottom: 0px;
+    quotes: "\201C" "\201D" "\2018" "\2019";
+}
+
+blockquote p {
+    font-size: 1.2em;
+    font-weight: 400;
+}
+.WhyFinnoIcons_container {
+    margin: 3em 0em;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.Icon_container {
+    display: flex;
+    flex-direction: column;
+    height: 9em;
+    width: 9em;
+    /* border: 0.2em solid #419ae1; */
+    background-color: #cbe5fb;
+    border-radius: 50%;
+    transition: 0s;
+}
+@media only screen and (max-width: 767px) {
+    .whyfinnofarms_container{
+        padding-bottom: 4em; 
+        overflow: hidden;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .WhyFinnoIcons_container{
+        flex-direction: column;
+        flex-wrap: nowrap;
+        margin-top: 3em;
+        zoom: 100%;
+    }
+    /* .Icon_container{
+        flex-direction: row;
+        zoom: 110%;
+        height: 8em;
+        width: 8em;
+    } */
+}
+
+
+.Icon_container:hover{
+    transform: scale(105%);
+    cursor: pointer;
+    transition-duration: 300ms;
+}
+.Icon_container span{
+    font-size: 1em;
+    font-weight: 600;
+}
+.even {
+    margin-bottom: 7em;
+}
+.odd {
+    margin-top: 7em;
+}
+@media only screen and (max-width: 600px) {
+    .even{
+        margin-bottom: 0;
+        margin-left: 8vw;
+    }
+    .odd{
+        margin-left: 55vw;
+        margin-top: 0;
+    }
+}

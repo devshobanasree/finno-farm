@@ -1,0 +1,41 @@
+/client/node_modules
+/client/package-lock.json
+/client/package.json
+
+
+
+
+#client/finnofarms
+
+/client/finnofarms/node_modules
+/client/finnofarms/.pnp
+/client/finnofarms.pnp.js
+
+# testing
+/client/finnofarms/coverage
+
+# production
+/client/finnofarms/build
+
+# misc
+/client/finnofarms.DS_Store
+/client/finnofarms.env.local
+/client/finnofarms.env.development.local
+/client/finnofarms.env.test.local
+/client/finnofarms.env.production.local
+
+/client/finnofarmsnpm-debug.log*
+/client/finnofarmsyarn-debug.log*
+/client/finnofarmsyarn-error.log*
+
+/client/finnofarms/src/images
+
+
+#server files
+/server/node_modules
+/server/pincodes.csv
+
+/TwilioRecoveryCode.txt
+
+
+**/.env

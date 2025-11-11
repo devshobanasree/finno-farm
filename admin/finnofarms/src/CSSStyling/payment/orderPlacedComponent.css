@@ -1,0 +1,50 @@
+.order-sucess-container {
+    text-align: center;
+    padding: 2.5em 0;
+    background: #EBF0F5;
+    min-height: 100vh;
+}
+
+.order-sucess-heading {
+    color: #88B04B;
+    font-family: "Nunito Sans", "Helvetica Neue", sans-serif;
+    font-weight: 900;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.checkmark {
+    color: #9ABC66;
+    font-size: 4em;
+    line-height: 3em;
+    text-align: center;
+    margin-left: -0.35em;
+  }
+  
+  .order-success-circle {
+    border-radius: 8em;
+    height: 10em;
+    width: 10em;
+    background: #F8FAF5;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+
+.order-success-para {
+    color: #404F5E;
+    font-family: "Nunito Sans", "Helvetica Neue", sans-serif;
+    font-size: 1em;
+    margin: 0;
+}
+
+.order-success-card {
+    background: white;
+    padding: 60px;
+    border-radius: 4px;
+    box-shadow: 0 2px 3px #C8D0D8;
+    display: inline-block;
+    margin: 0 auto;
+}

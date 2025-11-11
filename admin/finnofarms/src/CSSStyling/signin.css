@@ -1,0 +1,161 @@
+/* signinForm.css */
+.main-form-container {
+    height: 120vh;
+    padding-top: 10vh;
+}
+
+.form-img {
+    background-color: #547af7c0;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.signin-form-main-container {
+    height: 80vh;
+    width: 65vw;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    font-size: 1.5em;
+
+}
+
+.signin-form-container {
+    padding-left: 2.5vw;
+    padding-right: 2.5vw;
+    padding-top: 10vh ;
+    padding-bottom: 2vh;
+    /* text-align: center; */
+}
+
+.form-heading-h1{
+    margin-top:  0.1em;
+    font-size: 1.6em;
+    text-decoration: underline;
+    /* border : 1px solid red; */
+    margin-bottom: 0.5em;
+}
+
+.form-group {
+    margin-bottom: 0.5em;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: 600;
+    font-size: 75%;
+}
+
+.signin-form-input {
+    width: 100%;
+    padding: 8px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+}
+.signin-form-input:focus{
+  border: 2px solid #6e8df4c0;
+}
+.form-otp-input{
+  font-size: 2em;
+  zoom: 130%;
+}
+.error {
+    color: red;
+    font-size: 0.6em;
+    margin-top: 5px;
+}
+
+.form-btn-group {
+    display: flex;
+    justify-content: flex-start;
+}
+
+button {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 10px;
+    font-size: 0.5em;
+    cursor: pointer;
+    border: none;
+    margin-right: 3em;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+button {
+  appearance: none;
+  background-color: #2ea44f;
+  border-radius: 0.1em;
+  box-shadow: rgba(27, 31, 35, .1) 0 1px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: -apple-system,system-ui,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";
+  padding: 1em;
+  font-size: 0.6em;
+  font-weight: 600;
+  line-height: 1em;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+button:focus:not(:focus-visible):not(.focus-visible) {
+  box-shadow: none;
+  outline: none;
+}
+
+button:hover {
+  background-color: #2c974b;
+}
+
+button:focus {
+  box-shadow: rgba(46, 164, 79, .4) 0 0 0 3px;
+  outline: none;
+}
+
+button:disabled {
+  background-color: #94d3a2;
+  border-color: rgba(27, 31, 35, .1);
+  color: rgba(255, 255, 255, .8);
+  cursor: default;
+}
+
+button:active {
+  background-color: #298e46;
+  box-shadow: rgba(20, 70, 32, .2) 0 1px 0 inset;
+}
+
+
+.signup-option{
+  font-size: 60%;
+}
+
+@media screen and (max-width: 768px) {
+  .signin-form-input{
+    width: 100%;
+  }
+  .signin-form {
+    margin-top: 15px;
+  }
+  .form-heading-h1{
+    text-align: center;
+  }
+  .signup-option{
+    font-size: 15px;
+  }
+  label {
+    font-size: 100%;
+    padding-left: 5px;
+  }
+}

@@ -1,0 +1,41 @@
+/* BackToTopButton.css */
+
+.back-to-top-btn {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 0px;
+    background-color: #4285f4;
+    border: none;
+    border-radius: 10%;
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    z-index: 50;
+    transition: opacity 0.3s ease;
+}
+
+.back-to-top-img{
+    width: 50px;
+}
+
+.back-to-top-btn.show {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back-to-top-btn:hover {
+    background-color: #4285f4;
+}
+
+@media screen and (max-width: 768px) {
+    .back-to-top-btn {
+        width: 30px;
+        height: 30px;
+        right: -15px;
+    }
+    .back-to-top-img{
+        width: 30px;
+    }
+}

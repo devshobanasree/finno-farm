@@ -1,0 +1,223 @@
+.billing-container {
+    margin: 1em;
+    padding: 1em;
+    font-size: 120%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.address-btn,
+.service-btn {
+    background-color: #89c24d;
+    padding: 0.75em;
+    margin-top: 1.5em;
+}
+
+.address-btn {
+    width: 20%;
+}
+
+.add-address input[type=number]::-webkit-inner-spin-button, 
+.add-address input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+
+.add-address{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.add-address input{
+    width: 50%;
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+.or-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0.5em 0;
+    width: 88vw;
+    height: 5vh;
+}
+
+.or-line {
+    height: 1px;
+    width: 100%;
+    background-color: #000;
+}
+
+.bottom-line{
+    width: 50%;
+}
+
+.address-btn,
+.service-btn {
+    background-color: #89c24d;
+    padding: 0.75em;
+    margin-top: 1.5em;
+}
+
+.add-address-btn {
+    background-color: #89c24d;
+    padding: 0.75em;
+    margin-top: 1.5em;
+}
+
+
+.view-more-address-btn {
+    color: #89c24d;
+    background-color: transparent;
+    border: none;
+    text-decoration: underline;
+    box-shadow: none;
+}
+
+.view-more-address-btn:hover {
+    color: #6d9a3c;
+    background-color: transparent !important;
+}
+
+.timeslot-btn{
+    color:black;
+    background-color: transparent;
+    border: 0.2em solid #89c24d
+}
+.timeslot-btn:hover{
+    color: #ffffff;
+    background-color: #89c24d;
+}
+.timeslot-btn-active{
+    color: #ffffff;
+    background-color: #89c24d;
+}
+.address-btn:hover,
+.service-btn:hover,
+.placeorder-btn:hover {
+    background-color: #6d9a3c;
+}
+
+.saved-addresses,
+.service-heading,
+.billing-details-heading,
+.delivery-slot-heading{
+    font-weight: bold;
+    text-decoration: underline;
+    color: #89c24d;
+    font-size: 4vh;
+}
+
+.billing-details-section {
+    font-size: 0.8em;
+}
+
+.billing-amount-container{
+    display: flex;
+    justify-content: space-between;
+    width: 45%;
+}
+
+.payment-options-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    /* Ensures both items have the same height */
+    width: 100%;
+    margin-top: 1em;
+}
+
+.payment-option-dropdown {
+    flex: 1;
+    margin-right: 0.8em;
+}
+
+/* Remove border and add box-shadow to the dropdown */
+.payment-option-dropdown select {
+    width: 100%;
+    border: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    padding: 0.75em;
+    font-size: 0.8em;
+}
+
+.place-order-btn-container {
+    flex: 1;
+}
+
+.placeorder-btn {
+    background-color: #89c24d;
+    padding: 0.75em;
+    font-size: 0.8em;
+    width: 100%;
+    border: none;
+    /* Remove border from the button */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    /* Add box-shadow to the button */
+    cursor: pointer;
+}
+
+
+@media only screen and (min-width: 768px) {
+
+    .address-btn,
+    .service-btn {
+        margin-left: 1.5em;
+        margin-top: 0.2em;
+    }       
+
+    .add-address-btn{
+        margin-left: 0;
+    }
+
+    .billing-container {
+        margin: 2em;
+        padding: 1.5em;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+
+    .billing-details-section {
+        margin-left: 1.5em;
+        width: 50%;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+    .or-container {
+        width: 78vw;
+    }
+    .add-address{
+        width: 100%;
+    }
+    .add-address input,
+    .add-address button{
+        width: 100%;
+    }
+    .delivery-slot{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .service-btn {
+        margin-left: 1.5em;
+    }
+    .saved-addresses,
+    .service-heading,
+    .billing-details-heading,
+    .delivery-slot-heading{
+        font-weight: bold;
+        text-decoration: underline;
+        color: #89c24d;
+        font-size: 3vh;
+    }
+    .billing-amount-container{
+        display: flex;
+        justify-content: space-between;
+        width: 75%;
+    }
+}

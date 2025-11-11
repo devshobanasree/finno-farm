@@ -1,0 +1,104 @@
+.order-items-container{
+    min-height: 10vh; 
+    width: 75vw;
+    margin: 1.5em;
+    padding: 3.5em;
+    justify-content: center;
+    box-shadow: rgba(23, 23, 23, 0.35) 0px 5px 15px;
+}
+
+.order-item-container{
+    display: flex;
+    justify-content: flex-start;
+    gap: 60px;
+}
+
+.order-image {
+    width: 30vw;
+    height: 30vh;
+    border: 0.2em solid #89c14d;
+    object-fit: cover;
+}
+.order-details-section{
+    font-size: 0.7em;
+    margin-left: 1em;
+}
+.order-details {
+    font-size: 0.8em;
+    display: flex;
+    flex-direction: row;
+}
+
+.order-details-1 {
+    font-size: 1em;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    margin-left: 4%;
+    margin-right: 4%;
+}
+
+.order-bill-details-header {
+    
+    font-size: 1.5em;
+    display: flex;
+    margin-top: -50px;
+    margin-bottom: 10px;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+}
+
+.order-bill-details {
+    font-size: 0.8em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+
+@media screen and (min-width: 770px) {
+    .order-details {
+        display: flex;
+        justify-content: space-around;
+        font-size: 1em;
+    }
+    .order-image {
+        width: 20vw;
+        height: 30vh;
+        border: 0.2em solid #89c14d;
+        padding: 2em;
+    }
+    .order-details-section{
+        font-size: 1em;
+        margin-left: 1em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .order-items-container{
+        margin: 1em;
+        padding: 1em;
+    }
+    .order-item-container{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .order-image {
+        width: 100%;
+        height: 30vh;
+        border: 0.2em solid #89c14d;
+        object-fit: cover;
+    }
+    .order-details {
+        flex-direction: column;
+    }
+    .order-details-1 {
+        flex-direction: column;
+    }
+    .order-bill-details {
+        font-size: 0.7em;
+    }
+}

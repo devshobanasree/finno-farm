@@ -1,0 +1,70 @@
+.product-card {
+    margin: 0.5em;
+  }
+  .product-list-main-container{
+    margin-bottom: 25vh;
+  }
+  .product-list-container {
+    display: grid;
+    gap: 5vh 0;
+    /* border: 2px solid red; */
+    margin-top: 10vh;
+    margin-left: 7vw;
+    margin-right: 7vw;
+    margin-bottom: 10vh;
+  }
+  
+  /* iPad view: 2 products per row */
+  @media (max-width: 759px) {
+    .product-list-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  /* Desktop view: 4 products per row */
+  @media (min-width: 760px) {
+    .product-list-container {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  /* .navigation-btn{
+      display: flex;
+      align-items: center;
+  } */
+  .pagination-buttons {
+    margin: 1em;
+    /* border: 2px solid red; */
+    position: relative;
+  }
+  
+  .navigation-btn {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    background-image: linear-gradient(-180deg, #8ac24d 0%, #8ac24d 100%);
+    border-radius: .5rem;
+    box-sizing: border-box;
+    color: #FFFFFF;
+    touch-action: manipulation;
+    border-color: transparent;
+    font-size: 50%;
+    font-weight: 600;
+  }
+  
+  .navigation-btn:hover {
+    background-image: linear-gradient(-180deg, #8ac24d 0%, #8ac24d 100%);
+  }
+  
+  
+  .prev {
+      position: absolute;
+      left: 2em;
+  }
+  
+  .next {
+   position: absolute;
+   right: 2em;
+  }
+  
+  

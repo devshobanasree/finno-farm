@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500&family=Roboto:wght@300;400;500;700&display=swap');
+.category_heading {
+    background-color: #419ae1;
+    font-weight: 500;
+    line-height: 110%;
+    font-size: 2.5em;
+    text-align: center;
+    color: white;
+    padding-top: 0.5em;
+    margin-top: 0;
+    padding-bottom: 0.5em;
+}
+
+.categories-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: 50vh;
+    width: 95vw;
+}
+
+.category {
+    border: 2px solid transparent;
+    box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
+    border-radius: .5em;
+    display: flex;
+    list-style: none;
+    height: fit-content;
+    font-size: 1.5em;
+    width: 25vw;
+    justify-content: flex-start;
+    align-items: center;
+    margin: 0.5em;
+    z-index: 100;
+    margin-bottom: 40px;
+    transition: 0s;
+}
+.category:hover{
+    border: 2px solid rgb(40, 111, 217);
+    box-shadow: 5px 5px 0px 0px rgb(40, 111, 217);
+    transition-duration: 300ms;
+}
+.category_icons {
+    height: 5em;
+    width: 5em;
+}
+
+@media only screen and (max-width: 499px) {
+    .category {
+        width: 65vw;
+        zoom: 110%;
+        font-size: 1.2em;
+        margin-bottom: 20px;
+    }
+    .category_heading{
+        font-weight: 500;
+        font-size: 1.8em;
+    }
+           
+    .categories-container {
+        height: 100%;
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width: 500px) and (max-width: 767px) {
+    .category {
+        width: 40vw;
+        font-size: 1.2em;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .category {
+        width: 40vw;
+        font-size: 1.2em;
+    }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+   
+}
+
+@media only screen and (min-width: 1200px) {
+  
+}
